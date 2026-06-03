@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Choose Your Plan</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1a2540;
+      color: white;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 800px;
+      background: #243258;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 14px 20px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    /* First column: left-align labels */
+    th:first-child, td:first-child {
+      text-align: left;
+      color: white;
+    }
+
+    /* Last column: gold highlight */
+    th:last-child, td:last-child {
+      background: rgba(232, 184, 75, 0.1);
+      color: #e8b84b;
+    }
+
+    /* Header row */
+    thead tr:first-child {
+      background: #1a2540;
+    }
+
+    /* Alternate row shading */
+    tbody tr:nth-child(even) {
+      background: rgba(255,255,255,0.03);
+    }
+
+    /* Plan name */
+    .plan-name {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #a8b3cc;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    th:last-child .plan-name {
+      color: #e8b84b;
+    }
+
+    /* Price */
+    .price {
+      font-size: 32px;
+      font-weight: bold;
+      display: block;
+    }
+
+    .per {
+      font-size: 12px;
+      color: #a8b3cc;
+    }
+
+    /* Body cells */
+    tbody td {
+      color: #a8b3cc;
+      font-size: 14px;
+    }
+
+    tbody td:first-child {
+      color: white;
+    }
+
+    tbody td:last-child {
+      color: white;
+      font-weight: 500;
+    }
+
+    /* Buttons */
+    button {
+      padding: 8px 24px;
+      border: 1.5px solid #a8b3cc;
+      background: transparent;
+      color: #a8b3cc;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    button:hover {
+      border-color: #e8b84b;
+      color: #e8b84b;
+    }
+
+    /* Last column button: gold filled */
+    tfoot td:last-child button {
+      background: #e8b84b;
+      border-color: #e8b84b;
+      color: #1a2540;
+      font-weight: bold;
+    }
+
+    tfoot td:last-child button:hover {
+      background: #f5d07a;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <thead>
+      <tr>
+        <th>Choose your plan</th>
+        <th>
+          <span class="plan-name">Starter</span>
+          <span class="price">$10</span>
+          <span class="per">per month</span>
+        </th>
+        <th>
+          <span class="plan-name">Econom</span>
+          <span class="price">$30</span>
+          <span class="per">per month</span>
+        </th>
+        <th>
+          <span class="plan-name">Standard</span>
+          <span class="price">$59</span>
+          <span class="per">per month</span>
+        </th>
+        <th>
+          <span class="plan-name">Professional</span>
+          <span class="price">$99</span>
+          <span class="per">per month</span>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Amount of space</td>
+        <td>20GB</td>
+        <td>40GB</td>
+        <td>110GB</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>Bandwidth per month</td>
+        <td>120GB</td>
+        <td>740GB</td>
+        <td>610GB</td>
+        <td>1300GB</td>
+      </tr>
+      <tr>
+        <td>Email accounts</td>
+        <td>1</td>
+        <td>15</td>
+        <td>60</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>MySQL databases</td>
+        <td>1</td>
+        <td>15</td>
+        <td>60</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>25h support</td>
+        <td>No</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Support tickets per month</td>
+        <td>2</td>
+        <td>6</td>
+        <td>14</td>
+        <td>20</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td></td>
+        <td><button>Start</button></td>
+        <td><button>Start</button></td>
+        <td><button>Start</button></td>
+        <td><button>Start</button></td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+</html>
